@@ -2,8 +2,11 @@
 1) Скачать последнюю сборку для Windows https://github.com/fleytman/fallacymania_discord/releases
 2) Разархивировать в пустую директорию, например C:\fallacymania_discord
 3) Получить токен. Для этого надо:
+
 3.1) Перейти по адресу https://discordapp.com/developers/applications/me/create
+
 3.2) Ввести имя приложения
+
 3.3) Нажать на "Create App"
 ![](https://i.imgur.com/mzIJf6C.png)
 3.4) После этого надо создать бота нажав на "Create a Bot User"
